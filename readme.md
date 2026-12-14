@@ -147,7 +147,7 @@ Know of another tool? Either submit it here as a pull request or tell us on Blue
  - [Tuisky](https://github.com/sugyan/tuisky) - a TUI client for Bluesky
  - [TOKIMEKI](https://tokimekibluesky.vercel.app/) - alternative web client
  - [Unisky](https://github.com/UnicordDev/UniSky) - client for Windows 11, Windows 10 and Windows 10 Mobile 
- - [Veto](https://ve2.app/) - read-only web client for public Bluesky feeds with a filter for repeated posts
+ - [Veto](https://ve2.app/) - free web reader that can set aside posts in your feed for review when different authors express similar opinions in their own words
 
 ## Attribution
 
