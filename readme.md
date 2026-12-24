@@ -71,6 +71,7 @@ Know of another tool? Either submit it here as a pull request or tell us on Blue
  - [PostPocket](https://apps.apple.com/au/app/postpocket-save-read-later/id6670723615) - iOS app to bookmark posts
  - [Profile Cleaner](https://bsky.jazco.dev/cleanup) - clean up old posts, likes, and reposts from your Bluesky account
  - [Saki](https://usesaki.com) - Make BlueSky post scheduling easier than ever.
+ - [Set to Send](https://settosend.com) - Social media scheduler for Bluesky and Pinterest: posts, link cards, photos, videos and threads of up to 20 parts, with team approvals, a REST API and an MCP server. Free plan: 10 posts a month
  - [SkySweeper](https://skysweeper.p8.lu/) - automatically delete old posts
  - [Wamellow Discord Bot](https://wamellow.com/docs/notifications) - Get Bluesky posts into Discord, as they happen, with filters and pings 
 
