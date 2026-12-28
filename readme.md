@@ -94,6 +94,7 @@ Know of another tool? Either submit it here as a pull request or tell us on Blue
  - [Blu.Ski Terminal](https://blu.ski/terminal) - Bluesky firehose visualized as a computer terminal
  - [Blueviewer](https://blueviewer.pages.dev/) - Bluesky thread viewer
  - [Bluniversal Comments](https://github.com/joneslloyd/bluniversal-comments) – Start a conversation next to any web page using your Bluesky account
+ - [BskyDo](https://bskydo.com/) - Browse public profiles and save videos, audio, or original photos from Bluesky posts
  - [BskyInfo](https://www.bskyinfo.com/) - The Most Comprehensive Bluesky Tools Directory
  - [BskyThreadReader](https://bskythreadreader.glitch.me/) - Look at and share any Bluesky Thread without logging in.
  - [Byesky](https://byesky.pirhoo.com/) - Clean-up followings, non-mutuals or simply delete all your subscriptions with ease
